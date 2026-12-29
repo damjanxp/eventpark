@@ -1,6 +1,6 @@
-# EventPark
+# Event Parking Platform
 
-Parking platform for events: a lot of gates, a lot of cars, and a live view of how full everything is.
+Parking software for events: a lot of gates, a lot of cars, and a live view of how full everything is. The code uses the short name `eventpark`.
 
 > Work in progress. Everything runs locally. The AWS part is still being written and nothing is deployed yet.
 
