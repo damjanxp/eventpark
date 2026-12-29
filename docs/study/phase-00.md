@@ -288,7 +288,7 @@ so they can't be committed). When the sign-in session expires, you just run `aws
 
 **Preview of later phases:** this "no long-lived keys" idea repeats everywhere:
 - ECS tasks get credentials from their **task role** automatically (Phase 12).
-- GitHub Actions proves "I am workflow X in repo damjanxp/eventpark" with an **OIDC token** and gets a role's
+- GitHub Actions proves "I am workflow X in repo damjanxp/event-parking-platform" with an **OIDC token** and gets a role's
   temporary credentials (Phase 10/13). No AWS secret is stored in GitHub at all.
 
 ### 4.4 App roles ≠ IAM

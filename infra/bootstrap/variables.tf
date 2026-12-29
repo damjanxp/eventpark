@@ -6,7 +6,7 @@ variable "region" {
 variable "github_repository" {
   description = "owner/name of the repo whose workflows may deploy (OIDC trust policy)"
   type        = string
-  default     = "damjanxp/eventpark"
+  default     = "damjanxp/event-parking-platform"
 }
 
 variable "alarm_email" {
